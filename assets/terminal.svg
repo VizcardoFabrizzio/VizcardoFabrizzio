@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" role="img" aria-label="Terminal profile">
+  <defs>
+    <style>
+      .bg { fill: #0a0a0a; }
+      .bar { fill: #111111; }
+      .border { fill: #e63946; }
+      .text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; font-size: 16px; }
+      .user { fill: #f4d03f; font-weight: 700; }
+      .at { fill: #e6edf3; }
+      .host { fill: #e63946; font-weight: 700; }
+      .path { fill: #f4d03f; }
+      .sign { fill: #e63946; font-weight: 700; }
+      .cmd { fill: #e6edf3; }
+      .out { fill: #b0b8c4; }
+      .dir { fill: #f4d03f; }
+      .accent { fill: #e63946; }
+      .dim { fill: #7a828e; font-size: 13px; }
+    </style>
+  </defs>
+
+  <!-- Terminal window (i3/debian style) -->
+  <rect class="bg" x="0" y="0" width="920" height="470" rx="6"/>
+  <rect class="bar" x="0" y="0" width="920" height="34" rx="6"/>
+  <rect class="bar" x="0" y="18" width="920" height="16"/>
+  <rect class="border" x="0" y="34" width="920" height="2"/>
+
+  <!-- Window title -->
+  <text class="text dim" x="16" y="22">[1] bash</text>
+  <text class="text" x="460" y="22" text-anchor="middle" font-size="13">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="dim">:~</tspan>
+  </text>
+
+  <!-- whoami -->
+  <text class="text" x="28" y="78">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="path">:~</tspan><tspan class="sign">$ </tspan><tspan class="cmd">whoami</tspan>
+  </text>
+  <text class="text out" x="28" y="104">Vizcardo Fabrizzio</text>
+
+  <!-- role -->
+  <text class="text" x="28" y="140">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="path">:~</tspan><tspan class="sign">$ </tspan><tspan class="cmd">cat role.txt</tspan>
+  </text>
+  <text class="text out" x="28" y="166">Backend Development  /  DevOps &amp; Infrastructure</text>
+  <text class="text out" x="28" y="190">Aspiring Systems Programmer &amp; Security Researcher</text>
+
+  <!-- ls languages -->
+  <text class="text" x="28" y="226">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="path">:~</tspan><tspan class="sign">$ </tspan><tspan class="cmd">ls ./languages</tspan>
+  </text>
+  <text class="text" x="28" y="252">
+    <tspan class="dir">Python/   Go/   Java/   PHP/</tspan>
+  </text>
+
+  <!-- ls frameworks -->
+  <text class="text" x="28" y="288">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="path">:~</tspan><tspan class="sign">$ </tspan><tspan class="cmd">ls ./frameworks</tspan>
+  </text>
+  <text class="text" x="28" y="314">
+    <tspan class="dir">Django/   Gin/   Spring/   Laravel/</tspan>
+  </text>
+
+  <!-- ls environment -->
+  <text class="text" x="28" y="350">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="path">:~</tspan><tspan class="sign">$ </tspan><tspan class="cmd">ls ./environment</tspan>
+  </text>
+  <text class="text" x="28" y="376">
+    <tspan class="dir">Linux/   Git/   GitHub/   Docker/</tspan>
+  </text>
+
+  <!-- cat exploring -->
+  <text class="text" x="28" y="412">
+    <tspan class="user">fabrizzio</tspan><tspan class="at">@</tspan><tspan class="host">debian</tspan><tspan class="path">:~</tspan><tspan class="sign">$ </tspan><tspan class="cmd">cat ./exploring</tspan>
+  </text>
+  <text class="text" x="28" y="438">
+    <tspan class="accent">C/   Rust/</tspan>
+  </text>
+</svg>

@@ -29,3 +29,9 @@ Shell     Bash
     </td>
   </tr>
 </table>
+
+## `terminal`
+
+<p align="center">
+  <img src="assets/terminal.svg" width="920" alt="Terminal" />
+</p>

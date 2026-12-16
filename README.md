@@ -60,3 +60,25 @@ Shell     Bash
   <img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=F4D03F" alt="GitHub" />
   <img src="https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=E63946" alt="Docker" />
 </p>
+
+## stats
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=VizcardoFabrizzio&show_icons=true&hide=rank&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=F4D03F&text_color=ffffff"
+    height="165"
+    alt="GitHub stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VizcardoFabrizzio&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=ffffff"
+    height="165"
+    alt="Top languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=VizcardoFabrizzio&hide_border=true&background=0D1117&ring=E63946&fire=F4D03F&currStreakLabel=F4D03F&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"
+    alt="GitHub streak"
+  />
+</p>

@@ -82,3 +82,22 @@ Shell     Bash
     alt="GitHub streak"
   />
 </p>
+
+## exploring
+
+<p>
+  <img src="https://img.shields.io/badge/C-F4D03F?style=for-the-badge&logo=c&logoColor=0d0d0d" alt="C" />
+  <img src="https://img.shields.io/badge/Rust-E63946?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+</p>
+
+## roadmap
+
+```text
+backend -> devsecops -> systems -> security
+```
+
+## dream
+
+<p>
+  <img src="https://img.shields.io/badge/%E4%B8%8B%E4%B8%80%E7%AB%99%20--%3E-E63946?style=for-the-badge" alt="下一站 ->" /><img src="https://img.shields.io/badge/%E4%B8%AD%E5%9B%BD%20--%3E-F4D03F?style=for-the-badge" alt="中国 ->" /><img src="https://img.shields.io/badge/%E8%A5%BF%E5%AE%89%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6-E63946?style=for-the-badge" alt="西安电子科技大学" />
+</p>
